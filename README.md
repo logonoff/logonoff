@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://logonoff.co"><img src="https://i.imgur.com/bTCHToh.png" alt="esnupi" /></a>
+  <a href="https://logonoff.co" target="_blank"><img src="https://i.imgur.com/bTCHToh.png" alt="esnupi" /></a>
 </p>
 
 <!--
